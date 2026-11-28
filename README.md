@@ -13,7 +13,7 @@ The card philosophy, with its research sources, is in [PRINCIPLES.md](.agents/sk
 
 Give your agent this instruction:
 
-> Download all skills from this repository. Read its README and install them for this project. Preserve existing instructions and skills, and report any conflicts.
+> Download all skills from https://github.com/njiedev/anki-skills. Read its README and install them for this project. Preserve existing instructions and skills, and report any conflicts.
 
 The agent should:
 
