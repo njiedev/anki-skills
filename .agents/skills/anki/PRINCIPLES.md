@@ -94,15 +94,14 @@ explanatory depth, Rozenblit & Keil 2002).
 
 ### How many
 
-Let the count fall out of the gates, not a quota. Zero is a valid result.
+There is no target or cap. The gates above set the count: card every idea that
+passes them and nothing that doesn't. A short chat may earn zero cards, a long
+study session dozens. Never pad to look productive or cut a passing idea to hit
+a number.
 
-| Mode | Typical | Hard ceiling |
-|---|---|---|
-| `anki-auto` | 0-5 | 8 |
-| `anki` | propose up to 8 ideas; user prunes | 12 cards after splitting |
-
-If the user's due backlog is large or they recently deleted many generated cards,
-go lower.
+Each card still costs review time, so let the feedback steer how strict to be:
+if the user's due backlog is large or they recently deleted many generated
+cards, apply the "rank DOWN" signals harder.
 
 ## Step 2: Write cards
 

@@ -31,8 +31,9 @@ interactive workflow. Helper: `python <this folder>/anki_tool.py <command>`
 
 ## 1. Checkpoint 1: the idea list
 
-Follow `PRINCIPLES.md` Step 1 on the conversation. Present at most 8 candidate
-ideas as a numbered list, each one line, most valuable first:
+Follow `PRINCIPLES.md` Step 1 on the conversation. Present every candidate
+idea that passes the gates as a numbered list, each one line, most valuable
+first:
 
 ```
 1. [misconception fixed] DAgger needs a live expert to label new states — you

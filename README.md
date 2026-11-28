@@ -4,8 +4,8 @@ Agent skills that turn what you learned in a conversation into a few good Anki c
 
 | Skill | What it does |
 | --- | --- |
-| `anki` | Proposes up to 8 ideas, lets you prune them, may ask you to explain a shaky one back, then shows the cards for approval before importing. |
-| `anki-auto` | Picks, writes, checks and imports cards with no questions, then lists what it added. Stricter selection, usually 0-5 cards. |
+| `anki` | Proposes the ideas you earned, lets you prune them, may ask you to explain a shaky one back, then shows the cards for approval before importing. |
+| `anki-auto` | Picks, writes, checks and imports cards with no questions, then lists what it added. Stricter selection. Neither skill caps the number of cards: what passes the checks gets carded. |
 
 The card philosophy, with its research sources, is in [PRINCIPLES.md](.agents/skills/anki/PRINCIPLES.md).
 

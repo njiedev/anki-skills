@@ -9,7 +9,7 @@ allowed-tools: Read, Write, Bash, Agent
 Turn what the user actually learned in this conversation into a few excellent
 Anki cards **without asking the user anything**. The user chose this mode so
 they don't have to think about cards; the quality bar has to be enforced by
-you instead of by them, so be conservative: fewer, sharper cards.
+you instead of by them, so be conservative about what passes the gates.
 
 **First, read `../anki/PRINCIPLES.md` (relative to this skill's folder; the sibling `anki` skill) in full.** It defines what
 to card, how to write cards and how to check them. This file only adds the
@@ -42,8 +42,8 @@ bad pick:
 - Prefer, in order: misconceptions the user repaired; the user's own tested
   results; mechanisms they asked "why" about; contrasts between ideas they mixed
   up; terms they adopted.
-- Target **0-5 cards, never more than 8**. If nothing passes, add nothing and
-  say so in one line. That is a correct outcome.
+- No card limit: card every idea that passes these rules. If nothing passes,
+  add nothing and say so in one line. That is a correct outcome.
 
 ## 3. Write
 
