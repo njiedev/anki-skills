@@ -1,0 +1,4 @@
+interface:
+  display_name: "Make Anki cards (interactive)"
+  short_description: "Turn what you learned in this chat into Anki cards you approve"
+  default_prompt: "Use $anki to propose ideas I earned in this conversation, let me prune them, then import the approved cards."

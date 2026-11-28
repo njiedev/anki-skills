@@ -1,0 +1,4 @@
+interface:
+  display_name: "Make Anki cards (hands-off)"
+  short_description: "Card what you learned in this chat with no questions asked"
+  default_prompt: "Use $anki-auto to pick the ideas I demonstrably learned in this conversation, write and check the cards, and import them."
